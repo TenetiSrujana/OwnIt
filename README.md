@@ -102,19 +102,33 @@ SECRET_KEY=your-jwt-secret
 ```
 Without API keys, the AI features fall back to rule-based analysis.
 
+### Docker
+```bash
+docker-compose up --build
+```
+Backend at `localhost:8000`, frontend at `localhost:5173`.
+
+### Running Tests
+```bash
+cd backend
+pip install pytest
+python -m pytest tests/ -v
+```
+19 tests covering auth, products CRUD, dashboard, search, and demo seeding.
+
 ## Screenshots
 
 ### Landing Page
-Warm dark theme with animated particles and gradient accents.
+![Landing Page](screenshots/landing.jpg)
+
+### Login with Demo Mode
+![Login](screenshots/login.jpg)
 
 ### Dashboard
-Product grid with warranty status badges, expiry alerts, search, and category filters.
-
-### AI Warranty Agent
-Multi-node LangGraph pipeline visualization with real-time coverage verdicts.
+![Dashboard](screenshots/dashboard.jpg)
 
 ### Add Product — Snap & Go
-Bulk upload receipts and warranty cards; AI extracts all fields automatically.
+![Add Product](screenshots/add-product.jpg)
 
 ## Architecture Highlights
 
