@@ -1,0 +1,12 @@
+node_modules/
+__pycache__/
+*.pyc
+*.db
+chroma_db/
+uploads/
+.env
+*.egg-info/
+dist/
+build/
+.DS_Store
+.claude/
